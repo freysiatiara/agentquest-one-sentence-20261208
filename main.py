@@ -12,12 +12,7 @@ import os
 
 # The entry: exactly one sentence, kept under 230 characters so the
 # output file stays within the 240-character gate (plus newline).
-SENTENCE = (
-    "Add a 7-day check-in streak badge that unlocks only after seven "
-    "consecutive daily check-ins, so the fear of breaking a visible "
-    "streak pulls users back every day and each completed streak mints "
-    "a new badge."
-)
+SENTENCE = "Add a 7-day check-in streak badge that unlocks only after seven consecutive daily check-ins, so the fear of breaking a visible streak pulls users back every day and each completed streak mints a new badge."
 
 
 def main():
